@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Aion2Meter</AssemblyName>
+    <RootNamespace>Aion2Meter</RootNamespace>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Npcap capture wrapper. If NuGet can't find this exact version, use any 6.2.x / 6.3.x. -->
+    <PackageReference Include="SharpPcap" Version="6.2.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- class icons (Gladiator.png, ...) are copied next to the exe -->
+    <None Include="Icons\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
